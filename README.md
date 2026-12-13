@@ -1,5 +1,7 @@
 # hermes-telegram-sticky-ack
 
+**Язык / Language:** [Русский](#hermes-telegram-sticky-ack) · [English](#english)
+
 User-плагин для [Hermes Agent](https://github.com/NousResearch/hermes-agent): «липкая» реакция-подтверждение 👀 в Telegram.
 
 ## Зачем
