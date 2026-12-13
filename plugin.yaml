@@ -1,0 +1,4 @@
+name: telegram-sticky-ack
+version: 1.2.2
+description: "Keeps the 👀 processing reaction on the user's message after a successful turn (the bundled telegram adapter swaps it for 👍); 👎 on error and clear-on-/stop behaviour unchanged."
+requires_env: []
